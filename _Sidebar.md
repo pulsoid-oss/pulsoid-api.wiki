@@ -1,3 +1,4 @@
+[Welcome](Welcome-to-the-Pulsoid-API-documentation)
 ## Authorization token
 * [OAuth2 Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Authorization-Code-Grant)
 * [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing)
