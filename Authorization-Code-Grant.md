@@ -1,4 +1,3 @@
-### OAuth2 Authroization Code Grant Type <a name="oauth2_auth_code"></a>
 NOTE: Authroization Code Grant Type flow requires trusted server.
 [“Authorization Code Grant” in the OAuth2 RFC](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1)
 
