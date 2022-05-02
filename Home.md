@@ -1,2 +1,27 @@
-Welcome to the pulsoid-api wiki! [sdfsdf](https://github.com/pulsoid-oss/pulsoid-api/wiki/Obtainig-the-Token)
-[google](https://google.com)
+### Welcome to the Pulsoid API documentation. 
+
+Pulsoid enables real-time heart rate data transmission from the peripherals(like BLE heart rate monitors, smartwatches, etc) to the **Client**s. Pulsoid API allows reading real-time heart rate data.  
+
+
+**User**s - are real people who stream their heart rate data via Pulsoid.
+
+**Client**s - are applications that want to read Pulsoid users' data. The developer should request client credentials via the form. Received client credentials include client_secret which should be stored securely and never shared. 
+
+To consumer Pulsoid API, the developer should obtain an **authorization token**. **Authorization token** is used in every API call.
+Obtaining the token can be challenging but we are here to help you :).
+
+### How to obtain authorization token 
+
+If you have a _website_, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+
+If you have a _desktop application_ that is able to handle deep links, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+
+If you have a _backend server_, then [Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Authorization-Code-Grant) is suitable for you. 
+
+If you developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+
+### Recap
+So to integrate with pulsoid you need to
+1. Request client credentials via form
+2. Decide, what way of obtainig token is suitable for you
+3. Use the API
