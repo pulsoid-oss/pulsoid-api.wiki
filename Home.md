@@ -18,10 +18,10 @@ If you have a _desktop application_ that is able to handle deep links, then [Imp
 
 If you have a _backend server_, then [Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Authorization-Code-Grant) is suitable for you. 
 
-If you developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+If you developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant#web-page-response-mode) is suitable for you. 
 
 ### Recap
 So to integrate with Pulsoid you need to
 1. Request client credentials via [form](https://pulsoid.net/s/form-api)
-2. Decide, what way of obtaining token is suitable for you
+2. Decide, what way of obtaining tokens is suitable for you
 3. Use the API
