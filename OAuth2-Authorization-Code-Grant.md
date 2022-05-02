@@ -79,4 +79,4 @@ In our example:
 }
 ```
 
-Note that code can be exchanged for an access token only once.
+Note that code can be exchanged for an access token only once. [Refreshing access token.](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Refreshing-the-token)
