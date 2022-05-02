@@ -28,3 +28,5 @@ So, to integrate with Pulsoid you need to:
 1. Request client credentials via [form](https://pulsoid.net/s/form-api)
 2. Decide, what way of obtaining tokens is suitable for you
 3. Use the API
+
+### FAQ
