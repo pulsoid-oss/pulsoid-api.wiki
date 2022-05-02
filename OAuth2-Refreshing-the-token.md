@@ -67,3 +67,5 @@ Here is a sample response on success. It contains the new access token, refresh 
 After refresh the old refresh token and access token are invalid.
 When a user disconnects an app, we delete all tokens for that user. Both refresh and access tokens for that user will return 401 Unauth.
 We recommend performing a refresh when you receive a 401 Unauthorized.
+
+[Validate authorization token.](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
