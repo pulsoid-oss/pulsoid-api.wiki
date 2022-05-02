@@ -21,6 +21,8 @@ If you have a _backend server_, then [Authorization Code Grant](https://github.c
 
 If you are developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant#web-page-response-mode) is suitable for you. 
 
+If you are developing an enterprise application and want to use Pulsoid as a platform for obtaining real-time heart rate from your customers, then contact us at support@pulsoid.net. Also, you can read the [guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide) to check our capabilities.
+
 ### Recap
 So, to integrate with Pulsoid you need to:
 1. Request client credentials via [form](https://pulsoid.net/s/form-api)
