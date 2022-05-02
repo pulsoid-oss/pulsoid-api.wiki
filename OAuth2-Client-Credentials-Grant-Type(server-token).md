@@ -1,0 +1,1 @@
+OAuth2 Client Credentials Grant Type(server token) 
