@@ -15,11 +15,11 @@ If you are developing for _yourself_, then [Manual Token Issuing](https://github
 
 If you have a _website_, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
 
-If you have a _desktop application_ that is able to handle deep links, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+If you are developing a _desktop application_ that is able to handle deep links, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
 
 If you have a _backend server_, then [Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Authorization-Code-Grant) is suitable for you. 
 
-If you developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant#web-page-response-mode) is suitable for you. 
+If you are developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant#web-page-response-mode) is suitable for you. 
 
 ### Recap
 So to integrate with Pulsoid you need to
