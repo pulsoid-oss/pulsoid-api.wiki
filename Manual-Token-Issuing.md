@@ -1,1 +1,3 @@
-To obtain a token go to https://pulsoid.net/ui/keys and click the button "Create new token". Note that token issuing is a BRO plan feature available under paid subscription or trial. OAuth2 auth protocol implementation is a work in progress.
+To obtain a token go to https://pulsoid.net/ui/keys and click the button "Create new token". 
+
+**Note** that token issuing is a BRO plan feature available under paid subscription or trial. 
