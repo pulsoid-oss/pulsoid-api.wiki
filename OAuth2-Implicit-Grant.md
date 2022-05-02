@@ -30,7 +30,7 @@ GET 'https://pulsoid.net/oauth2/authorize?response_type=code&client_id=3d3fa070-
 https://<your registered redirect URI>/#token=token_type=bearer&access_token=<access code>&expires_in=90000&scope=data:heart_rate:read&state=<echoed back state your application path on authorization step> 
 ```
 3) After redirecting the application developer can access access_token from the fragment of the page's URL.
-
+[Validate authorization token.](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
 ## Response mode
 To give more flexibilities we in Pulsoid decided to extend the OAuth2 protocol. 
 ### Web page response mode
