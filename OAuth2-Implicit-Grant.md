@@ -51,5 +51,7 @@ GET https://pulsoid.net/oauth2/authorize
 
 ![response mode webpage sample](https://pulsoid-magi.nyc3.cdn.digitaloceanspaces.com/api-documentation/response-mode-webpage-sample.png)
 
+[Validate authorization token.](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
+
 
  
