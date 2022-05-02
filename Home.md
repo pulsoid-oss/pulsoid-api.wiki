@@ -11,6 +11,7 @@ To consumer Pulsoid API, the developer should obtain an **authorization token**.
 Obtaining the token can be challenging but we are here to help you :).
 
 ### How to obtain an authorization token 
+If you are developing for _yourself_, then [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing) is suitable for you. 
 
 If you have a _website_, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
 
