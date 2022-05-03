@@ -89,4 +89,16 @@ wss://dev.pulsoid.net/api/v1/data/real_time?access_token=8c4da3ce-7ed7-4a19-a1f1
   }
 }
 ```
+
+#### Websocket URL Request Example With response_mode=text_plain_only_heart_rate
+
+```bash
+wss://dev.pulsoid.net/api/v1/data/real_time?access_token=8c4da3ce-7ed7-4a19-a1f1-058498661e45
+```
+#### Websocket Message Example With response_mode=text_plain_only_heart_rate
+```json
+123
+```
+
+
 ---------------
