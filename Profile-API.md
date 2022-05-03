@@ -1,4 +1,4 @@
-### Read profile information<a name="read_profile"></a>
+### Read Profile Information<a name="read_profile"></a>
 ---------------
 This method allows reading the information of the user. It includes premium status, channel, and login(can be an email).
 #### Request
