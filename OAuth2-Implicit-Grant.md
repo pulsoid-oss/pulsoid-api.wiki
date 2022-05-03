@@ -36,7 +36,7 @@ To give more flexibilities we in Pulsoid decided to extend the OAuth2 protocol.
 ### Web page response mode
 Web page response mode is suitable for mod developers. After authorizing access user will be redirected to the Pulsoid web page with the authorization token. The user is able to manually copy the authorization token and paste it into the config file, etc. 
 
-To enable this capability add `response_mode=web_page` query parameter from the step 1) [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant#web-page-response-mode).
+To enable this capability add `response_mode=web_page` query parameter from the step 1) [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant).
 
 Example:
 ```bash
