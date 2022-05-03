@@ -9,7 +9,7 @@ This method allows reading the latest heart rate of the user. Note that most hea
 |scope| `data:heart_rate:read`|
 
 
-#### Request parameters
+#### Parameters explained:
 |name|type|location|possible values|default|description|
 | ------------- |:-------------:|-------------:|-------------:|-------------:|-------------:|
 |response_mode|string|query|`json`, `text_plain_only_heart_rate`|`json`|Allow control format of response|
