@@ -8,6 +8,7 @@
 * [Validate authorization token](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
 * [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing)
 ## API
+* [Errors](https://github.com/pulsoid-oss/pulsoid-api/wiki/Errors)
 * [Scopes](https://github.com/pulsoid-oss/pulsoid-api/wiki/Scopes)
 * [Profile](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API)
 * [Heart Rate Data ](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API)
