@@ -5,6 +5,7 @@
 * [OAuth2 Password Grant Type](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Password-Grant-Type)
 * [OAuth2 Refreshing the token](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Refreshing-the-token)
 * [OAuth2 Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant)
+    * [Web Page Response Mode](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant#web-page-response-mode)
 * [Validate authorization token](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
 * [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing)
 ## API
