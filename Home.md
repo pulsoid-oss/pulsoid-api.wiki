@@ -13,13 +13,13 @@ Obtaining the token can be challenging but we are here to help you :).
 ### How to obtain an authorization token 
 If you are developing for _yourself_, then [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing) is suitable for you. 
 
-If you have a _website_, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+If you have a _website_, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant) is suitable for you. 
 
-If you are developing a _desktop application_ that is able to handle deep links, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant) is suitable for you. 
+If you are developing a _desktop application_ that is able to handle deep links, then [Implicit Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant) is suitable for you. 
 
-If you have a _backend server_, then [Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/Authorization-Code-Grant) is suitable for you. 
+If you have a _backend server_, then [Authorization Code Grant](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Authorization-Code-Grant) is suitable for you. 
 
-If you are developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/Implicit-Grant#web-page-response-mode) is suitable for you. 
+If you are developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant#web-page-response-mode) is suitable for you. 
 
 If you are developing an enterprise application and want to use Pulsoid as a platform for obtaining real-time heart rate from your customers, then contact us at support@pulsoid.net. Also, you can read the [guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide) to check our capabilities.
 
