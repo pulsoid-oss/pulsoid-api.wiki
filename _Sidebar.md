@@ -11,6 +11,9 @@
 * [Errors](https://github.com/pulsoid-oss/pulsoid-api/wiki/Errors)
 * [Scopes](https://github.com/pulsoid-oss/pulsoid-api/wiki/Scopes)
 * [Profile](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API)
+    * [Read via Rest](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API#read-heart-rate-via-rest)
+    * [Read via WebSocket](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API#read-heart-rate-via-websocket)
 * [Heart Rate Data ](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API)
+    * [Read Profile Information](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API#read-profile-information)
 ## Misc
 * [Enterprise Integration Guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide)
