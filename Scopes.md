@@ -2,4 +2,4 @@
 - `data:heart_rate:read`
 - `data:heart_rate:write`
 - `profile:read`
-- `profiles:create`
+- `profiles:create` - scope is available for [`client_credentials`](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Client-Credentials-Grant-Type(server-token)) grant type
