@@ -1,0 +1,1 @@
+Feel free to contact us with any questions at support@pulsoid.net or [Discord](https://discord.gg/g9Y4Bp7YYz).
