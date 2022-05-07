@@ -1,21 +1,28 @@
 The client credentials grant flow is meant only for server-to-server API requests that use an app access token.
 
-To get an access token, send an HTTP POST request to https://dev.pulsoid.net/oauth2/token. Set the following `x-www-form-urlencoded` parameters as appropriate for your app.
+To get an access token, send an HTTP POST request to https://pulsoid.net/oauth2/token. Set the following `x-www-form-urlencoded` parameters as appropriate for your app.
 
 | Name   |      Type      |  Description |
 |----------|:-------------:|:------|
-| client_id |  string | Your client ID. |
-| client_secret | string |    Your client secret.|
 | grant_type | string |    Must be set to client_credentials |
 
+There should be Authoirzation header with base64 encoded client_id:client_secret.
+For example:
+for `client_id=c0403af6-998a-4b22-b08b-cc7329bbdc03` and `client_secret=b2729cb2-a34a-4641-aa92-b66b2d27eabd`
+there should be header 
 
-The following example shows the parameters in the body of the POST (the parameters are formatted for easier reading).
-```
-client_id=084eedb8-47d6-4b7b-8fe7-58a462a3d79f
-&client_secret=b2c6de79-c80b-4001-9d8f-452a2bf31c69
-&grant_type=client_credentials
-```
+`Authorization: Basic YzA0MDNhZjYtOTk4YS00YjIyLWIwOGItY2M3MzI5YmJkYzAzOmIyNzI5Y2IyLWEzNGEtNDY0MS1hYTkyLWI2NmIyZDI3ZWFiZA==`
 
+### Curl request example
+```
+curl --request POST \
+  --url https://pulsoid.net/oauth2/token \
+  --header 'Authorization: Basic YzA0MDNhZjYtOTk4YS00YjIyLWIwOGItY2M3MzI5YmJkYzAzOmIyNzI5Y2IyLWEzNGEtNDY0MS1hYTkyLWI2NmIyZDI3ZWFiZA==' \
+  --header 'Content-Type: application/x-www-form-urlencoded' \
+  --data grant_type=client_credentials \
+  --data scope=profile:create
+```
+### Curl response example
 If the request succeeds, it returns an access token.
 ```
 {
