@@ -8,6 +8,7 @@
     * [Web Page Response Mode](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant#web-page-response-mode)
 * [Validate authorization token](https://github.com/pulsoid-oss/pulsoid-api/wiki/Validate-authorization-token)
 * [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing)
+* [Revoke Token](https://github.com/pulsoid-oss/pulsoid-api/wiki/Revoke-authorization-token)
 ## API
 * [Errors](https://github.com/pulsoid-oss/pulsoid-api/wiki/Errors)
 * [Scopes](https://github.com/pulsoid-oss/pulsoid-api/wiki/Scopes)
