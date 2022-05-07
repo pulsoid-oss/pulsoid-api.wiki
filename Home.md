@@ -8,7 +8,7 @@ Pulsoid enables real-time heart rate data transmission from the peripherals(like
 **Client**s - are applications that want to read Pulsoid users' data. The developer should request client credentials via the [form](https://pulsoid.net/s/form-api). Received client credentials include client_secret which should be stored securely and never shared. 
 
 To consumer Pulsoid API, the developer should obtain an **authorization token**. **Authorization token** is used in every API call.
-Obtaining the token can be challenging but we are here to help you :).
+Obtaining the token can be challenging but we are [here](https://discord.com/invite/g9Y4Bp7YYz) to help you :).
 
 ### How to obtain an authorization token 
 If you are developing for _yourself_, then [Manual Token Issuing](https://github.com/pulsoid-oss/pulsoid-api/wiki/Manual-Token-Issuing) is suitable for you. 
@@ -21,7 +21,7 @@ If you have a _backend server_, then [Authorization Code Grant](https://github.c
 
 If you are developing a _plugin or desktop application_, then [Implicit Grant with response_type=web_page](https://github.com/pulsoid-oss/pulsoid-api/wiki/OAuth2-Implicit-Grant#web-page-response-mode) is suitable for you. 
 
-If you are developing an enterprise application and want to use Pulsoid as a platform for obtaining real-time heart rate from your customers, then contact us at support@pulsoid.net. Also, you can read the [guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide) to check our capabilities.
+If you are developing an enterprise application and want to use Pulsoid as a platform for obtaining real-time heart rate from your customers, then contact us at support@pulsoid.net or [Discord](https://discord.gg/g9Y4Bp7YYz). Also, you can read the [guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide) to check our capabilities.
 
 ### Recap
 So, to integrate with Pulsoid you need to:
