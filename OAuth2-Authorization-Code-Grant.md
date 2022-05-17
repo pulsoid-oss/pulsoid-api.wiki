@@ -15,7 +15,7 @@ GET https://pulsoid.net/oauth2/authorize
 Parameters explained:
 
 | Name   |      Type      |  Description |
-|----------|:-------------:|------:|
+|----------|:-------------:|:------|
 | client_id |  string | Your client ID. |
 | redirect_uri |    string   |   Your registered redirect URI. This must exactly match the redirect URI registered in the prior. |
 | response_type | string |    Should be always `code`|
