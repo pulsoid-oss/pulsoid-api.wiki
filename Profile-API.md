@@ -13,6 +13,8 @@ This method allows reading the information of the user. It includes premium stat
 | -------------|:-------------|:-------------:|
 |channel|string|User's channel e.g. twitch.tv/pulsoid|
 |login|string|User's login e.g. pulsoid, support@pulsoid.net|
+|mobile_login|boolean|Indicates whether user did login via mobile client|
+|heart_rate|boolean|Indicates whether user transmit any heart rate data|
 
 #### Curl Request Example
 
@@ -26,6 +28,8 @@ curl --request GET \
 {
 	"channel": "twitch.tv/pulsoid",
 	"login": "support@pulsoid.net"
+	"mobile_login": true,
+	"heart_rate": true
 }
 ```
 ---------------
