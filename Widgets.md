@@ -42,28 +42,45 @@ This method allows reading the information of the user's widgets.
 |scope| `widgets:read`|
 
 #### Response
-Response is an array of object. Each object represents a widget.
-| name        |type| description|           
-| -------------|:-------------|:-------------:|
-|channel|string|User's channel e.g. twitch.tv/pulsoid|
-|login|string|User's login e.g. pulsoid, support@pulsoid.net|
-|mobile_login|boolean|Indicates whether user did login via mobile client|
-|heart_rate|boolean|Indicates whether user transmit any heart rate data|
+Response is an array of object. Each object represents a [widget](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#entity_widget).
 
 #### Curl Request Example
 
 ```bash
 curl --request GET \
-  --url https://pulsoid.net/api/v1/profile \
+  --url https://pulsoid.net/api/v1/widgets \
   --header 'Authorization: Bearer 8c4da3ce-7ed7-4a19-a1f1-058498661e45'
 ```
 #### Response Example
 ```json
 {
-	"channel": "twitch.tv/pulsoid",
-	"login": "support@pulsoid.net"
-	"mobile_login": true,
-	"heart_rate": true
+  "widgets": [
+    {
+      "id": "40b0131e-fe68-4020-90a0-1a5eb78fd9b4",
+      "meta_id": "b828337f-cdb0-49d2-8e55-9b1285cd0d22",
+      "configuration": {}
+    },
+    {
+      "id": "95680ad2-8d19-44fe-996c-280db1bd6bf1",
+      "meta_id": "f0654a12-3a59-4beb-b567-c5febda19c48",
+      "configuration": {
+        "ranges": [
+          {
+            "to": 90,
+            "from": 60,
+            "color": "#04bbafff"
+          },
+          {
+            "to": 100,
+            "from": 91,
+            "color": "#fdb008ff"
+          }
+        ],
+        "heartColor": "#f72d21ff",
+        "heartEnabled": true
+      }
+    }
+  ]
 }
 ```
 ---------------
