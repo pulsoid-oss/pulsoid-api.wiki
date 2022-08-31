@@ -15,6 +15,10 @@
 * [Profile](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API)
     * [Read](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API#read-profile-information)
 * [Heart Rate Data ](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API)
-    * [Read Profile Information](https://github.com/pulsoid-oss/pulsoid-api/wiki/Profile-API#read-profile-information)
+    * [Read Via Rest](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API#read-heart-rate-via-rest)
+    * [Read Via Websocket](https://github.com/pulsoid-oss/pulsoid-api/wiki/Heart-Rate-Data-API#read-heart-rate-via-websocket)
+* [Widgets](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets)
+    * [Entity](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#entity)
+    * [Read](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#read-widgets-information)
 ## Misc
 * [Enterprise Integration Guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide)
