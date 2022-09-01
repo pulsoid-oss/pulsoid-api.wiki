@@ -108,8 +108,8 @@ Response is an updated [widget](https://github.com/pulsoid-oss/pulsoid-api/wiki/
 
 ```bash
 curl --request POST \
-  --url https://pulsoid.net/api/v1/widgets/8c4da3ce-7ed7-4a19-a1f1-058498661e45 \
-  --header 'Authorization: Bearer 877c6195-0654-4c20-8305-b7414b9fed6a' \
+  --url https://pulsoid.net/api/v1/widgets/40b0131e-fe68-4020-90a0-1a5eb78fd9b4 \
+  --header 'Authorization: Bearer 8c4da3ce-7ed7-4a19-a1f1-058498661e45' \
   --header 'Content-Type: application/json' \
   --data '{
   "configuration" : {
