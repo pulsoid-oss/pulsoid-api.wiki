@@ -20,5 +20,6 @@
 * [Widgets](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets)
     * [Entity](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#entity)
     * [Read](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#read-widgets-information)
+    * [Update](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#update-widget-)
 ## Misc
 * [Enterprise Integration Guide](https://github.com/pulsoid-oss/pulsoid-api/wiki/Enterprise-Integration-Guide)
