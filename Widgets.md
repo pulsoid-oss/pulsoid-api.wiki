@@ -86,7 +86,7 @@ curl --request GET \
 ---------------
 ### Update Widget <a name="update_widget"></a>
 ---------------
-This method allows updating the information of the user's widget.
+This method allows updating the information of the user's [widget](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#entity_widget).
 #### Request
 | name        | value|           
 | ------------- |:-------------:|
