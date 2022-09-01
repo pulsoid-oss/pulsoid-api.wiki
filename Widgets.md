@@ -84,3 +84,49 @@ curl --request GET \
 }
 ```
 ---------------
+### Update Widget <a name="update_widget"></a>
+---------------
+This method allows updating the information of the user's widget.
+#### Request
+| name        | value|           
+| ------------- |:-------------:|
+|url|`https://dev.pulsoid.net/api/v1/widgets/{widget.id}`|
+|method|`POST`|
+|scope| `widgets:update`|
+
+
+**Body Param**
+| name        | value|           
+| ------------- |:-------------:|
+|configuration|Json representing new widget's configuration|
+
+#### Response
+Response is an updated [widget](https://github.com/pulsoid-oss/pulsoid-api/wiki/Widgets#entity_widget).
+
+
+#### Curl Request Example
+
+```bash
+curl --request POST \
+  --url https://pulsoid.net/api/v1/widgets/8c4da3ce-7ed7-4a19-a1f1-058498661e45 \
+  --header 'Authorization: Bearer 877c6195-0654-4c20-8305-b7414b9fed6a' \
+  --header 'Content-Type: application/json' \
+  --data '{
+  "configuration" : {
+    "font": "Comics Sans"
+  }
+}'
+```
+#### Response Example
+```json
+{
+  "widget": {
+    "id": "40b0131e-fe68-4020-90a0-1a5eb78fd9b4",
+    "meta_id": "b828337f-cdb0-49d2-8e55-9b1285cd0d22",
+    "configuration": {
+      "font": "Comics Sans"
+    }
+  }
+}
+```
+---------------
