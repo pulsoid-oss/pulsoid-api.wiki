@@ -5,6 +5,7 @@
 |id|string|Identifier of the widget|
 |meta_id|string|Meta identifier of the widget, encodes type of the widget|
 |configuration|json|Valid json, encodes widget's configuration. Exact scheme of configuration is derived from the meta id.|
+|name|string|The widget's name|
 
 **Example**
 
@@ -27,7 +28,8 @@
     ],
     "heartColor": "#f72d21ff",
     "heartEnabled": true
-  }
+  },
+  "name": "Some name"
 }
 ```
 
