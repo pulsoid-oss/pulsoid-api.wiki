@@ -60,7 +60,8 @@ curl --request GET \
     {
       "id": "40b0131e-fe68-4020-90a0-1a5eb78fd9b4",
       "meta_id": "b828337f-cdb0-49d2-8e55-9b1285cd0d22",
-      "configuration": {}
+      "configuration": {},
+      "name": "Some name"
     },
     {
       "id": "95680ad2-8d19-44fe-996c-280db1bd6bf1",
@@ -80,7 +81,8 @@ curl --request GET \
         ],
         "heartColor": "#f72d21ff",
         "heartEnabled": true
-      }
+      },
+      "name": "Widget 2"
     }
   ]
 }
@@ -127,7 +129,8 @@ curl --request POST \
     "meta_id": "b828337f-cdb0-49d2-8e55-9b1285cd0d22",
     "configuration": {
       "font": "Comics Sans"
-    }
+    },
+    "name": "Widget 1"
   }
 }
 ```
