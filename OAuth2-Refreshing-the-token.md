@@ -1,3 +1,6 @@
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
+
 New OAuth2 access tokens have expirations. Token-expiration periods vary in length, based on how the token was acquired.
 Tokens return an expires_in field indicating how long the token should last. However, you should build your applications
 in such a way that they are resilient to token authentication failures. In other words, an application capable of
