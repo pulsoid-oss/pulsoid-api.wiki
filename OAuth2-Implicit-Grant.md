@@ -1,3 +1,6 @@
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
+
 [“Implicit Grant” in the OAuth2 RFC](https://datatracker.ietf.org/doc/html/rfc6749#section-4.2)
 
 1) Send the user you want to authenticate to your registered redirect URI. An authorization page will ask the user to sign up or log into Pulsoid and allow the user to choose whether to authorize your application/identity system.
