@@ -1,1 +1,1 @@
-# [New is moved here](docs.pulsoid.net)
+# [New doc is moved here](https://docs.pulsoid.net)
