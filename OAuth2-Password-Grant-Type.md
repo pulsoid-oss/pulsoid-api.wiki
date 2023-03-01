@@ -1,1 +1,2 @@
-OAuth2 Password Grant Type
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
