@@ -1,3 +1,6 @@
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
+
 ### Read Heart Rate via Rest<a name="read_heart_rate_via_rest"></a>
 ---------------
 This method allows reading the latest heart rate of the user. Note that most heart rate monitors can measure changes in heart rate once per second, so it is reasonable to query this endpoint once per 500 ms to receive real-time heart rate data.
