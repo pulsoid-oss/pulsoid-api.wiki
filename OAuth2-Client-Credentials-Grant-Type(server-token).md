@@ -1,3 +1,6 @@
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
+
 The client credentials grant flow is meant only for server-to-server API requests that use an app access token.
 
 To get an access token, send an HTTP POST request to https://pulsoid.net/oauth2/token. Set the following `x-www-form-urlencoded` parameters as appropriate for your app.
