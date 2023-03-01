@@ -1,3 +1,6 @@
+# This documentation is DEPRECATED
+# [New doc is moved here](https://docs.pulsoid.net)
+
 ### Read Profile Information<a name="read_profile"></a>
 ---------------
 This method allows reading the information of the user. It includes premium status, channel, and login(can be an email).
